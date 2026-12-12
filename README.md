@@ -1,3 +1,5 @@
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:C9A45C&height=180&section=header&text=Abdelaziz%20Mohamed&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Full%20Stack%20.NET%20Developer&descAlignY=58&descSize=20" alt="banner" /></p>
+
 <h1 align="center">Hi, I'm Abdelaziz Mohamed</h1>
 <h3 align="center">Aspiring Full Stack .NET Developer</h3>
 
@@ -37,10 +39,11 @@ Live Demo: https://grand-royal-hotel.vercel.app/
 <p>
   <img src="https://github-readme-stats.vercel.app/api?username=zezo-157&show_icons=true&theme=dark&hide_border=true" height="150" />
   <img src="https://streak-stats.demolab.com/?user=zezo-157&theme=dark&hide_border=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zezo-157&layout=compact&theme=dark&hide_border=true" height="150" />
 </p>
 
 ### Connect With Me
-- LinkedIn: https://www.linkedin.com/in/abdelaziz-mohamed-dotnet/
+<a href="https://www.linkedin.com/in/abdelaziz-mohamed-dotnet/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 
 ### Contribution Snake
