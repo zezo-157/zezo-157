@@ -4,7 +4,7 @@
 
 # Abdelaziz Mohamed
 
-### Aspiring Full Stack .NET Developer
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=C9A45C&center=true&vCenter=true&width=560&lines=Aspiring+Full+Stack+.NET+Developer;Building+with+C%23+%26+ASP.NET+Core;Angular+%7C+TypeScript+%7C+SQL+Server;Clean+code.+Practical+apps.)](https://github.com/zezo-157)
 
 ![Egypt](https://img.shields.io/badge/Egypt-C9A45C?style=for-the-badge&labelColor=0d1117)
 
@@ -12,17 +12,25 @@
 
 ---
 
-## About
+## ◆ About
 
-Computer Science student from Egypt focused on Full Stack .NET development. I build clean, practical web applications with C#, ASP.NET Core, Angular, and SQL Server.
+Computer Science student from Egypt focused on Full Stack .NET development. I build clean, practical web applications with C#, ASP.NET Core, Angular, and SQL Server — from database design to polished, role-based user interfaces.
 
-## Currently Learning
+> Clean code. Practical apps. Built to be used.
 
-- ASP.NET Core
-- REST APIs
-- Entity Framework Core
+## ◆ Currently Learning
 
-## Tech Stack
+<div align="center">
+
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-C9A45C?style=flat-square&labelColor=0d1117)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-0d1117?style=flat-square)
+![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-C9A45C?style=flat-square&labelColor=0d1117)
+
+</div>
+
+Deepening my backend skills with ASP.NET Core, REST APIs, and Entity Framework Core.
+
+## ◆ Tech Stack
 
 <div align="center">
 
@@ -36,9 +44,11 @@ Computer Science student from Egypt focused on Full Stack .NET development. I bu
 
 </div>
 
-## Featured Projects
+## ◆ Featured Projects
 
 ### [Grand Royal Hotel](https://github.com/zezo-157/GrandRoyal-Hotel)
+
+![Angular](https://img.shields.io/badge/Angular-C9A45C?style=flat-square&labelColor=0d1117) ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square)
 
 A complete hotel management frontend built with Angular 20 and TypeScript, with role-based dashboards and full booking flows.
 
@@ -46,14 +56,22 @@ A complete hotel management frontend built with Angular 20 and TypeScript, with 
 
 ### [Event Management System](https://github.com/zezo-157/Event-Management-System)
 
+![C#](https://img.shields.io/badge/C%23-0d1117?style=flat-square)
+
 C# console application for managing users, events, registrations, ticket orders, and simulated payments.
 
-## Connect
+## ◆ Connect
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=C9A45C)](https://www.linkedin.com/in/abdelaziz-mohamed-dotnet/)
 
 ![Profile views](https://komarev.com/ghpvc/?username=zezo-157&label=Profile%20views&color=C9A45C&style=flat-square)
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:C9A45C&height=90&section=footer&animation=fadeIn" alt="Black and gold wave divider" width="100%" />
 
 </div>
