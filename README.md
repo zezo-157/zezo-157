@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="media-generation-create-a-wide-github-profile-b-0-88b69b4c-a743-447c-9ee9-5c9dc04882ce.webp" alt="Abdelaziz Mohamed — Aspiring Full Stack .NET Developer" width="100%" />
+
 # Abdelaziz Mohamed
 
 ### Aspiring Full Stack .NET Developer
@@ -51,5 +53,7 @@ C# console application for managing users, events, registrations, ticket orders,
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=C9A45C)](https://www.linkedin.com/in/abdelaziz-mohamed-dotnet/)
+
+![Profile views](https://komarev.com/ghpvc/?username=zezo-157&label=Profile%20views&color=C9A45C&style=flat-square)
 
 </div>
